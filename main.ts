@@ -894,12 +894,9 @@ class QuizModal extends BaseModal {
             const btn = this.optionsList.createEl("button", { text: opt.text, cls: "fc-option-btn" });
 
             // Add staggered animation
-            btn.style.opacity = "0";
-            btn.style.transform = "translateY(10px)";
+            btn.addClass("fc-option-enter");
             setTimeout(() => {
-                btn.style.transition = "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)";
-                btn.style.opacity = "1";
-                btn.style.transform = "translateY(0)";
+                btn.addClass("fc-option-visible");
             }, 50 * idx);
 
             btn.onclick = () => {
@@ -1000,7 +997,7 @@ class FlashcardModal extends BaseModal {
         const card = this.cards[this.currentIndex];
         this.cardFront.setText(card.question);
         // Hide answer initially to prevent seeing it during flip animation
-        this.cardBack.style.visibility = "hidden";
+        this.cardBack.addClass("fc-card-back-hidden");
         this.cardBack.setText(card.answer);
     }
 
@@ -1013,7 +1010,7 @@ class FlashcardModal extends BaseModal {
             this.scoreGroup.removeClass("is-hidden");
             // Reveal answer after flip animation is halfway done (when card is perpendicular)
             setTimeout(() => {
-                this.cardBack.style.visibility = "visible";
+                this.cardBack.removeClass("fc-card-back-hidden");
             }, 300); // 300ms = halfway through 0.6s flip animation
         }
     }
@@ -1164,7 +1161,7 @@ class JsonFlashcardSettingTab extends PluginSettingTab {
                 })
             );
 
-        containerEl.createEl("h3", { text: t("settings_stats_title", this.plugin.settings.language) });
+        new Setting(containerEl).setName(t("settings_stats_title", this.plugin.settings.language)).setHeading();
         const stats = this.plugin.getSRSStats();
 
         const statsContainer = containerEl.createDiv({ cls: "fc-settings-stats" });

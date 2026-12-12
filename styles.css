@@ -592,3 +592,18 @@
 .is-mobile .modal-content::-webkit-scrollbar {
     display: none;
 }
+
+.fc-option-btn.fc-option-enter {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.fc-option-btn.fc-option-enter.fc-option-visible {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fc-card-back-hidden {
+    visibility: hidden;
+}
