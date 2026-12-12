@@ -2,7 +2,7 @@
   <img src=".github/obsidian-flash-quizz.png" alt="obsidian-flash-quizz icon" width="300" height="302" />
 </p>
 
-# Flash & Quizz for Obsidian
+# Flash Quizz for Obsidian
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) [![Release](https://img.shields.io/github/v/release/infinition/obsidian-flash-quizz?style=flat)](https://github.com/infinition/obsidian-flash-quizz/releases) [![Obsidian Plugin](https://img.shields.io/badge/Obsidian-Plugin-7C3AED?style=flat&logo=obsidian&logoColor=white)](https://obsidian.md/plugins?id=flash-quizz) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/infinition)
 
@@ -43,7 +43,7 @@ Flashcards and quizzes use `flashcard` and `quizz` code blocks inside your notes
 
 ## Installation
 
-Search for **Flash&Quizz** in Obsidian's Community Plugins browser.
+Search for **Flash Quizz** in Obsidian's Community Plugins browser.
 
 ---
 
